@@ -2,19 +2,19 @@
     "currently_under_test": false,
     "days_until_next_test": 2,
     "description": "A daily updated list of suspicious, snooping, sniffing and hacking attempts from IP addresses against services like SSH, HTTP and Wordpress Hack Attempts",
-    "end_datetime": "2027-01-01T23:06:19.251552",
-    "end_epoch": 1798844779.251552,
+    "end_datetime": "2027-01-02T07:28:15.200200",
+    "end_epoch": 1798874895.2002,
     "issue_link": "https://github.com/mitchellkrogza/Suspicious.Snooping.Sniffing.Hacking.IP.Addresses/issues/new/choose",
     "link": "https://github.com/mitchellkrogza/Suspicious.Snooping.Sniffing.Hacking.IP.Addresses",
     "name": "Suspicious.Snooping.Sniffing.Hacking.IP.Addresses",
-    "previous_end_datetime": "2026-12-31T18:53:09.836887",
-    "previous_end_epoch": 1798743189.836887,
-    "previous_start_datetime": "2026-12-31T18:40:37.472549",
-    "previous_start_epoch": 1798742437.472549,
+    "previous_end_datetime": "2027-01-01T23:06:19.251552",
+    "previous_end_epoch": 1798844779.251552,
+    "previous_start_datetime": "2027-01-01T18:51:28.064078",
+    "previous_start_epoch": 1798829488.064078,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "https://raw.githubusercontent.com/mitchellkrogza/Suspicious.Snooping.Sniffing.Hacking.IP.Addresses/master/ips.list",
-    "start_datetime": "2027-01-01T18:51:28.064078",
-    "start_epoch": 1798829488.064078
+    "start_datetime": "2027-01-02T07:17:08.148798",
+    "start_epoch": 1798874228.148798
 }
